@@ -12,19 +12,18 @@ const CONFIG = {
 
   // Seven letters. "photo" is optional: e.g. "images/letter1.jpg" or ""
   letters: [
-    { from: "Family Member 1", photo: "", message: "Mama, you are the first place I learned what love feels like. Thank you for every meal, every prayer and every hug. Happy birthday." },
-    { from: "Family Member 2", photo: "", message: "You carried so much and still found room to smile for us. I see it now, and I am grateful. Have the most beautiful birthday." },
-    { from: "Family Member 3", photo: "", message: "Your laugh can turn an ordinary day into a good one. I hope today gives you as much joy as you give us." },
-    { from: "Family Member 4", photo: "", message: "When I did not believe in myself, you did. Much of who I am began with your faith in me. I love you." },
-    { from: "Family Member 5", photo: "", message: "Thank you for your patience, your wisdom and your open arms. Home is wherever you are." },
-    { from: "Family Member 6", photo: "", message: "You have a way of knowing when we need you before we say a word. Today, let us take care of you." },
-    { from: "Family Member 7", photo: "", message: "For all the years you have poured into us, we wish you health, peace and many happy returns, Mama." }
+    { from: "Amani", photo: "", message: "You carried so much and still found room to smile for us. I see it now, and I am grateful. Have the most beautiful birthday." },
+    { from: "Shishi", photo: "", message: "Aunty Sister Doctor, thank you for playing so many roles in my life. I am truly blessed to have you. You rock. Happy Birthday. May you live LONG" },
+    { from: "Pauline", photo: "", message: "Happy Birthday to the most amazing, loving, diligent, smart, sister that God blessed me with ❤️." },
+    { from: "Shosho", photo: "", message: "Thank you for your patience, your wisdom and your open arms. Home is wherever you are." },
+    { from: "Manasseh", photo: "", message: "You have a way of knowing when we need you before we say a word. Today, let us take care of you." },
+    { from: "Favour", photo: "", message: "Happy Birthday to the best aunt. Hope your day is as bright and special as you are." }
   ],
 
   // Add or remove lines as you like
   photos: [
     { src: "images/photo1.jpg", caption: "Our beautiful Mama" },
-    { src: "images/photo2.jpg", caption: "Together as a family" },
+    { src: "The fam.jpg", caption: "Together as a family" },
     { src: "images/photo3.jpg", caption: "That smile" },
     { src: "images/photo4.jpg", caption: "A day to remember" }
   ],
@@ -37,7 +36,7 @@ const CONFIG = {
     ["How you make us special", "In countless small ways, you hold our family together."]
   ],
 
-  tribute: "Dear Agnes,\nYou are the garden we grew up in. You gave us roots when we needed to feel safe and sunlight when we needed to grow. Today we celebrate you: your heart, your strength and every year of your wonderful life.",
+  tribute: "Dear Agnes,You are the garden we grew up in. You gave us roots when we needed to feel safe and sunlight when we needed to grow. Today we celebrate you: your heart, your strength and every year of your wonderful life.",
   signoff: "We love you, always. Your whole family ❤️"
 };
 
