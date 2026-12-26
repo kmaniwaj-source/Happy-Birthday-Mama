@@ -1,0 +1,82 @@
+:root{--blush:#f8d7dd;--lav:#ddd0f0;--ivory:#fffaf3;--gold:#c9a45c;--rose:#c4567a;--ink:#4d2b47}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(180deg,var(--blush),var(--ivory) 25%,var(--lav) 50%,var(--ivory) 75%,var(--blush));color:var(--ink);font:500 1.2rem/1.6 "Cormorant Garamond",Georgia,serif;text-align:center;overflow-x:hidden;padding-bottom:110px}
+h1,h2{font-weight:600;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2.3rem,8vw,4rem)}
+h2{font-size:clamp(2rem,6vw,3rem)}
+.script{font-family:"Great Vibes",cursive;font-size:2.1rem;color:var(--rose)}
+
+/* Entrance */
+.entrance{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:24px}
+.arch{max-width:620px;width:100%;padding:90px 24px 40px;border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:7px;border-radius:999px 999px 24px 24px;background:radial-gradient(circle at 50% 20%,#fff,var(--ivory) 45%,var(--blush));box-shadow:0 0 60px #fff}
+.arch>*{margin-bottom:18px}
+.garden{display:flex;justify-content:center;align-items:flex-end;width:100%;max-width:640px}
+.garden svg{width:14%;transform-origin:bottom;animation:sway 5s ease-in-out infinite alternate}
+.garden svg:nth-child(even){width:11%;animation-delay:-2.5s}
+
+.btn{font:600 1.15rem "Cormorant Garamond",Georgia,serif;min-height:48px;padding:10px 26px;margin:6px;border:1px solid var(--gold);border-radius:40px;background:#a83e63;color:#fff;cursor:pointer;box-shadow:0 8px 22px #c4567a55}
+.btn.soft{background:var(--ivory);color:var(--ink)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+section{max-width:1000px;margin:auto;padding:80px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:30px;margin-top:36px}
+
+/* Envelopes */
+.envelope{position:relative;height:170px;border:1px solid var(--gold);border-radius:8px;background:var(--blush);cursor:pointer;perspective:600px;font:inherit;color:var(--ink);box-shadow:0 12px 24px #7a3f6a2e;transition:transform .3s}
+.envelope:hover{transform:translateY(-5px)}
+.flap{position:absolute;inset:0 0 auto;height:60%;background:var(--lav);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s}
+.seal{position:absolute;top:45%;left:calc(50% - 25px);width:50px;height:50px;border-radius:50%;background:var(--rose);border:3px double var(--gold);display:grid;place-items:center;color:#fff;transition:opacity .3s}
+.name{position:absolute;bottom:10px;inset-inline:8px;font-size:1.3rem}
+.envelope::before,.envelope::after{content:"✿";position:absolute;bottom:6px;left:10px;color:var(--rose);font-size:1.6rem}
+.envelope::after{left:auto;right:10px}
+.open .flap{transform:rotateX(180deg)}
+.open .seal{opacity:0}
+
+dialog{margin:auto;width:min(92vw,560px);max-height:88vh;overflow:auto;padding:56px 24px 28px;border:2px solid var(--gold);border-radius:14px;background:var(--ivory);color:var(--ink);text-align:center}
+dialog[open]{animation:rise .6s ease}
+dialog::backdrop{background:#3b1f3acc}
+.close{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:#fff;color:var(--ink);font-size:1.1rem;cursor:pointer}
+#letterText{white-space:pre-line;margin:12px 0}
+dialog img{max-width:100%;max-height:55vh;border-radius:6px}
+
+/* Polaroids */
+.polaroid{background:#fff;border:0;padding:12px 12px 16px;cursor:pointer;font:italic 500 1.15rem "Cormorant Garamond",serif;color:var(--ink);box-shadow:0 16px 30px #7a3f6a33;transform:rotate(-2deg);transition:transform .3s;position:relative}
+.polaroid:nth-child(even){transform:rotate(2deg)}
+.polaroid:hover{transform:none}
+.polaroid::after{content:"🌸";position:absolute;top:-14px;right:-8px;font-size:1.8rem}
+.frame{display:block;aspect-ratio:1;margin-bottom:10px}
+.frame img{width:100%;height:100%;object-fit:cover}
+.placeholder{display:grid;place-items:center;width:100%;aspect-ratio:1;background:linear-gradient(135deg,var(--blush),var(--lav));font-size:1.1rem;padding:16px}
+
+/* Gratitude */
+.reason{min-height:150px;padding:20px;border:1px solid var(--gold);border-radius:80px 12px;background:#fff9;font:inherit;color:var(--ink);cursor:pointer}
+.reason b{display:block;font-size:2.4rem}
+.reason[aria-expanded="true"]{background:var(--blush)}
+.reason span{display:block;animation:rise .6s}
+
+#finale{padding-top:40px}
+#finale .garden{margin:0 auto 24px}
+.tribute{max-width:620px;margin:20px auto;white-space:pre-line;font-size:1.35rem}
+
+.player{position:fixed;z-index:5;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 12px;width:max-content;max-width:94vw;padding:6px 14px;border:1px solid var(--gold);border-radius:30px;background:#fffaf3ee;font-size:1rem}
+#play{min-height:44px;padding:0 14px;border:0;border-radius:22px;background:var(--lav);color:var(--ink);font:inherit;cursor:pointer}
+input[type=range]{width:100px;vertical-align:middle;accent-color:var(--rose)}
+#musicNote{width:100%;font-size:.9rem}
+#musicNote:empty{display:none}
+
+/* Magic */
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:4}
+.petal{position:absolute;top:-30px;width:14px;height:18px;background:#e98ba8;border-radius:70% 0;opacity:.7;animation:fall linear infinite}
+.spark{position:absolute;color:var(--gold);animation:twinkle 3s ease-in-out infinite}
+.fly{position:absolute;filter:drop-shadow(0 0 8px #b99cff);animation:wander 18s ease-in-out infinite alternate}
+.fly i{display:block;font-style:normal;font-size:1.6rem;animation:flutter .5s ease-in-out infinite alternate}
+.confetti{position:absolute;top:-20px;width:9px;height:14px;animation:fall 3.5s ease-in forwards}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(600deg)}}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+@keyframes twinkle{0%,100%{opacity:0}50%{opacity:1}}
+@keyframes wander{50%{transform:translate(20vw,-12vh)}100%{transform:translate(-8vw,10vh)}}
+@keyframes flutter{to{transform:scaleX(.4)}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
