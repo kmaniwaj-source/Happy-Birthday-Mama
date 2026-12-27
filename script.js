@@ -21,11 +21,15 @@ const CONFIG = {
   ],
 
   // Add or remove lines as you like
-  photos: [
-    { src: "images/photo1.jpg", caption: "Our beautiful Mama" },
-    { src: "The fam.jpg", caption: "Together as a family" },
-    { src: "images/photo3.jpg", caption: "That smile" },
-    { src: "images/photo4.jpg", caption: "A day to remember" }
+  photos: [ 
+    { src: "D:\ Users\ PC\ Downloads\ Mummy photo website stuff\ Photo 5.jpeg", caption: ""},
+    { src: "D:\ Users\ PC\ Downloads\ Mummy photo website stuff\ Photo 1.jpeg", caption: "" },
+    { src: "D:\ Users\ PC\ Downloads\ Mummy photo website stuff\ Photo 2.jpeg", caption: "" },
+    { src: "D:\ Users\ PC\ Downloads\ Mummy photo website stuff\ Photo 3.jpeg", caption: "" },
+    { src: "D:\ Users\ PC\ Downloads\ Mummy photo website stuff\ Photo 4.jpeg", caption: "" },
+    { src: "D:\ Users\ PC\ Downloads\ Mummy photo website stuff\ Photo 5.jpeg", caption: ""},
+    { src: "D:\ Users\ PC\ Downloads\ Mummy photo website stuff\ Photo 6.jpeg", caption: ""},
+    { src: , caption: ""}  
   ],
 
   reasons: [
