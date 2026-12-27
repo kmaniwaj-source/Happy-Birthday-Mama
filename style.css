@@ -21,7 +21,7 @@ h2{font-size:clamp(2rem,6vw,3rem)}
 button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 
 section{max-width:1000px;margin:auto;padding:80px 20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:30px;margin-top:36px}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:30px;margin:36px auto 0}.grid>*{flex:0 1 230px}
 
 /* Envelopes */
 .envelope{position:relative;height:170px;border:1px solid var(--gold);border-radius:8px;background:var(--blush);cursor:pointer;perspective:600px;font:inherit;color:var(--ink);box-shadow:0 12px 24px #7a3f6a2e;transition:transform .3s}
