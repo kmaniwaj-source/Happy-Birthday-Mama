@@ -8,7 +8,7 @@ const CONFIG = {
   heading: "To Our Beautiful and Loving Lovely Agnes",
   greeting: "Happy Birthday! ❤️",
   motherName: "Agnes",
-  music: "music/birthday.mp3",
+  music: "MKONO WA BWANA by Zabron Singers (SMS SKIZA 8561961 TO 811).mp3",
 
   // Seven letters. "photo" is optional: e.g. "images/letter1.jpg" or ""
   letters: [
@@ -22,13 +22,14 @@ const CONFIG = {
 
   // Add or remove lines as you like
   photos: [ 
-    { src: "images\ Photo 5.jpeg", caption: ""},
+    
     { src: "images\ Photo 1.jpeg", caption: "" },
     { src: "images\ Photo 2.jpeg", caption: "" },
     { src: "images\ Photo 3.jpeg", caption: "" },
     { src: "images\ Photo 4.jpeg", caption: "" },
     { src: "images\ Photo 5.jpeg", caption: ""},
     { src: "images\ Photo 6.jpeg", caption: ""},
+    { src: "images\ Photo 5.jpeg", caption: ""},
   ],
 
   reasons: [
