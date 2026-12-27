@@ -28,7 +28,14 @@ const CONFIG = {
     { src: "Photo 4.jpeg", caption: "" },
     { src: "Photo 5.jpeg", caption: ""},
     { src: "Photo 6.jpeg", caption: ""},
-    { src: "Photo 5.jpeg", caption: ""},
+    { src: "Photo 7.jpeg", caption: ""},
+    { src: "Photo 8.jpeg", caption: ""},
+    { src: "Photo 9.jpeg", caption: ""},
+    { src: "Photo 10.jpeg", caption: ""},
+    { src: "Photo 11.jpeg", caption: ""},
+    { src: "Photo 12.jpeg", caption: ""},
+    { src: "Photo 13.jpeg", caption: ""},
+    { src: "Photo 14.jpeg", caption: ""},
   ],
 
   reasons: [
