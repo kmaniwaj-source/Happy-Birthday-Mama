@@ -22,7 +22,6 @@ const CONFIG = {
 
   // Add or remove lines as you like
   photos: [ 
-    
     { src: "Photo 1.jpeg", caption: "" },
     { src: "Photo 2.jpeg", caption: "" },
     { src: "Photo 3.jpeg", caption: "" },
