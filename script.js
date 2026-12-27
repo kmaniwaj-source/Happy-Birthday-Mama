@@ -29,7 +29,6 @@ const CONFIG = {
     { src: "D:\ Users\ PC\ Downloads\ Mummy photo website stuff\ Photo 4.jpeg", caption: "" },
     { src: "D:\ Users\ PC\ Downloads\ Mummy photo website stuff\ Photo 5.jpeg", caption: ""},
     { src: "D:\ Users\ PC\ Downloads\ Mummy photo website stuff\ Photo 6.jpeg", caption: ""},
-    { src: , caption: ""}  
   ],
 
   reasons: [
@@ -40,7 +39,7 @@ const CONFIG = {
     ["How you make us special", "In countless small ways, you hold our family together."]
   ],
 
-  tribute: "Dear Agnes,You are the garden we grew up in. You gave us roots when we needed to feel safe and sunlight when we needed to grow. Today we celebrate you: your heart, your strength and every year of your wonderful life.",
+  tribute: "Dear Agnes, You are the garden we grew up in. You gave us roots when we needed to feel safe and sunlight when we needed to grow. Today we celebrate you: your heart, your strength and every year of your wonderful life.",
   signoff: "We love you, always. Your whole family ❤️"
 };
 
